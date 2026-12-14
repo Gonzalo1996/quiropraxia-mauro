@@ -31,7 +31,7 @@ export default function MissionVision({
 
             <span className="mt-4 h-[3px] w-14 rounded-full bg-[#4F9F34]" />
 
-            <p className="mt-6 text-left text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8">
+            <p className="mt-6 text-left text-[14px] leading-6 text-[#5A5A5A] md:text-base md:leading-7 whitespace-pre-line">
               {item.text}
             </p>
           </article>
