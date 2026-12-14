@@ -33,22 +33,35 @@ export default function AboutDoctor() {
           </span>
 
           <h2 className="mt-4 text-[32px] font-bold leading-tight text-[#1A3A5B] md:text-[44px]">
-            Dr. Mauricio Cantero
+            Quiropráctico y Lic. Mauro Cantero
           </h2>
 
           <p className="mt-3 text-[14px] font-medium text-[#5A5A5A] md:text-base">
-            Matrícula Profesional M.N. 124590
+            Matrícula Profesional de Neuquén – MP NQN 1136
           </p>
 
           <div className="my-6 h-px w-full bg-[#eaeaea]" />
 
           <p className="text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8">
-            El Dr. Mauricio Cantero es egresado con honores de la
-            Universidad de Buenos Aires y se especializó en Quiropraxia
-            Deportiva y Posturología Clínica en centros de formación de
-            renombre internacional. Su enfoque terapéutico integra los
-            métodos de ajuste manual más avanzados y el análisis
-            biomecánico asistido por computadora.
+          Desde la adolescencia conviví con problemas de columna que me llevaron a atravesar una cirugía y realizar más de 120 sesiones de kinesiología.
+          </p>
+          <p className="text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8 mt-4">
+          Sé lo que significa vivir con dolor, probar diferentes tratamientos y sentir la frustración de no encontrar la mejoría que uno espera.
+          </p>
+          <p className="text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8 mt-4">
+          Esa experiencia me motivó a estudiar Kinesiología y Fisiatría en la Universidad Nacional de Entre Ríos, donde conocí la quiropraxia gracias a Ariel Rossetti, uno de mis profesores y posteriormente mi director de tesis.
+          </p>
+          <p className="text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8 mt-4">
+          Fue en la quiropraxia donde encontré una herramienta que marcó una verdadera diferencia en mi recuperación. Esa experiencia personal despertó mi interés por esta profesión.
+          </p>
+          <p className="text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8 mt-4">
+          En agosto de 2020 inicié mi camino profesional en la quiropraxia. Desde entonces, realicé dos formaciones en quiropraxia y adquirí experiencia trabajando junto a profesionales en Santa Fe y Neuquén.
+          </p>
+          <p className="text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8 mt-4">
+          En enero de 2025 inicié mi proyecto propio y, el 13 de octubre de ese mismo año, inauguré mi consultorio actual en Neuquén.          
+          </p>
+          <p className="text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8 mt-4">
+          Lo que comenzó como una búsqueda de respuestas a mi propio dolor se convirtió en una vocación: acompañar a otras personas a recuperar su movilidad y mejorar su calidad de vida.
           </p>
 
           <h3 className="mt-8 text-[20px] font-bold text-[#1A3A5B] md:text-2xl">

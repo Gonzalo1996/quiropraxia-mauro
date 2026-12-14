@@ -12,53 +12,53 @@ export default function QuienesSomosPage() {
       <PageHero
         image="/images/div.st-hero.png"
         imageAlt="Equipo de Quiropraxia Mauro"
-        eyebrow="TU BIENESTAR, NUESTRA PRIORIDAD"
-        title="Quiénes"
-        titleHighlight="Somos"
-        description="Somos un equipo comprometido con el cuidado de la salud y el bienestar. Trabajamos desde una mirada profesional y personalizada, acompañando a cada persona para mejorar su calidad de vida."
+        eyebrow="ENTIENDO LO QUE SIGNIFICA VIVIR CON DOLOR"
+        title="Sobre"
+        titleHighlight="Mauro"
+        description="Mi propia experiencia con los problemas de columna me llevó a buscar respuestas, formarme profesionalmente y dedicarme a acompañar a personas que, como yo, buscan recuperar su movilidad y calidad de vida."
       />
       <AboutDoctor />
       <PhilosophyAndHours />
       <MissionVision 
         leftTitle="Nuestra Misión"
-        leftText="Optimizar la salud y la vitalidad de nuestra comunidad a través de ajustes quiroprácticos de precisión, educando sobre la importancia de una columna libre de subluxaciones vertebrales y promoviendo hábitos de vida saludables de forma preventiva."
+        leftText="Contribuir a mejorar la salud y la calidad de vida de las personas a través del cuidado de la columna vertebral y el sistema nervioso, promoviendo una participación activa y consciente en el cuidado de su salud."
         rightTitle="Nuestra Visión"
-        rightText="Consolidarnos como el centro quiropráctico de referencia nacional, reconocido por nuestra excelencia profesional, constante innovación tecnológica en análisis postural, y por ser un espacio donde cada paciente encuentra el camino hacia el máximo bienestar integral."
+        rightText="Ser un centro quiropráctico de referencia que inspire una nueva manera de comprender y cuidar la salud, promoviendo hábitos que permitan a las personas disfrutar de una vida más activa y plena."
       />
 
       <OurValues
-        eyebrow="PILASTRES DE NUESTRO SERVICIO"
+        eyebrow="LOS VALORES QUE GUÍAN NUESTRA ATENCIÓN"
         title="Nuestros Valores"
         separatorImage="/images/logo-separador.png"
         separatorAlt="Separador visual de la sección"
         values={[
           {
+            title: "Calidez humana",
+            description:
+              "Tratamos a cada persona con empatía, respeto y cercanía.",
+            image: "/images/quienes-somos/icon-box-uno.png",
+            imageAlt: "Calidez humana",
+          },
+          {
+            title: "Formación continua",
+            description:
+              "Nos capacitamos constantemente para mejorar la calidad de nuestra atención.",
+            image: "/images/quienes-somos/icon-box-uno.png",
+            imageAlt: "Formación continua",
+          },
+          {
+            title: "Honestidad",
+            description:
+              "Actuamos con transparencia y responsabilidad, respetando las necesidades de cada persona.",
+            image: "/images/quienes-somos/icon-box-uno.png",
+            imageAlt: "Honestidad",
+          },
+          {
             title: "Compromiso",
             description:
-              "Nos dedicamos a brindar una atención cercana y profesional, escuchando las necesidades de cada persona.",
+              "Nos involucramos en tu evolución y te acompañamos durante el proceso de cuidado de tu salud.",
             image: "/images/quienes-somos/icon-box-uno.png",
-            imageAlt: "Compromiso con el bienestar de cada paciente",
-          },
-          {
-            title: "Excelencia",
-            description:
-              "Buscamos la mejora continua a través de la formación profesional y una atención cuidadosa y responsable.",
-            image: "/images/quienes-somos/icon-box-uno.png",
-            imageAlt: "Excelencia y formación profesional",
-          },
-          {
-            title: "Integridad",
-            description:
-              "Trabajamos con honestidad, respeto y transparencia, construyendo una relación de confianza con cada paciente.",
-            image: "/images/quienes-somos/icon-box-uno.png",
-            imageAlt: "Integridad y confianza en la atención",
-          },
-          {
-            title: "Bienestar integral",
-            description:
-              "Promovemos una mirada integral de la salud, acompañando a las personas en la construcción de hábitos saludables.",
-            image: "/images/quienes-somos/icon-box-uno.png",
-            imageAlt: "Bienestar y hábitos saludables",
+            imageAlt: "Compromiso",
           },
         ]}
       />

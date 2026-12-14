@@ -16,21 +16,19 @@ export default function PhilosophyAndHours() {
           </div>
 
           <h2 className="text-[30px] font-bold leading-tight text-[#1A3A5B] sm:text-[36px] md:text-[42px]">
-            Pasión por el bienestar integral y el equilibrio del sistema nervioso
+            Atenderte como me hubiera gustado que me atendieran a mí
           </h2>
 
           <p className="mt-6 text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8">
-            En nuestra clínica creemos que la quiropraxia es mucho más que
-            aliviar un dolor de espalda momentáneo. Se trata de desbloquear
-            la capacidad natural de autocuración de su organismo, asegurando
-            que la comunicación entre su cerebro y el resto de su cuerpo
-            fluya sin interferencias.
+          Mi experiencia como paciente me enseñó lo importante que es sentirse escuchado, comprendido y acompañado por el profesional que nos atiende.
           </p>
 
           <p className="mt-4 text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8">
-            Liderados por el Dr. Mauricio Cantero, nos dedicamos a ofrecer
-            un enfoque clínico riguroso, seguro y de alta calidez humana
-            para personas de todas las edades.
+          Por eso, para mí es fundamental conocer tus preocupaciones, aclarar tus dudas y brindarte un espacio donde puedas sentirte cómodo y en confianza.
+          </p>
+
+          <p className="mt-4 text-[14px] leading-7 text-[#5A5A5A] md:text-base md:leading-8">
+          Detrás de cada consulta hay una persona, una historia y una necesidad que merece ser escuchada.
           </p>
         </div>
 
