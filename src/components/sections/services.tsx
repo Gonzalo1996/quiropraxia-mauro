@@ -7,10 +7,10 @@ import Button from "@/components/ui/button";
 const services = [
   {
     id: 1,
-    title: "Quiropraxia",
-    subtitle: "Cuidado y bienestar",
+    title: "Primeros pasos",
+    subtitle: "Conocé qué esperar antes de venir al consultorio.",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "Si buscás aliviar el dolor, mejorar tu movilidad o cuidar tu columna a largo plazo, el primer paso es conocer tu situación para saber cómo podemos ayudarte.",
     image: "/images/services/servicio-uno.png",
   },
   {
@@ -48,9 +48,9 @@ export default function Services() {
       {/* ENCABEZADO */}
       <div className="services-header">
 
-        <span>SERVICIOS</span>
+        <span>TU PRIMEARA VISITA</span>
 
-        <h2>Quiropraxia según tus necesidades</h2>
+        <h2>Conocé cómo trabajamos</h2>
       {/*
         <p className="services-subtitle">
           Un enfoque personalizado para acompañarte en tu bienestar.
@@ -68,8 +68,7 @@ export default function Services() {
         </div>
 
         <p className="services-intro">
-        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
-        Lorem Ipsum the industry's standard dummy text.
+        En este video de tres minutos te explicamos qué es la quiropraxia, cómo trabajamos y qué podés esperar de nuestra atención.
         </p>
 
       </div>
@@ -78,8 +77,9 @@ export default function Services() {
       <div className="services-line"></div>
 
       {/* TARJETAS */}
+      {/*
       <div className="services-cards">
-
+ 
         {services.map((service) => (
           <button
             key={service.id}
@@ -90,14 +90,14 @@ export default function Services() {
             onClick={() => setActiveService(service)}
           >
             <div className="service-card-image">
-              {/*
+             
               <Image
                 src={service.image}
                 alt={service.title}
                 width={400}
                 height={250}
               />
-              */}
+              
             </div>
 
             <div className="service-card-title">
@@ -107,7 +107,7 @@ export default function Services() {
         ))}
 
       </div>
-
+*/}
       {/* CONTENIDO DEL SERVICIO */}
       <div className="service-detail">
 

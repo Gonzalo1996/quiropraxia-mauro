@@ -15,45 +15,70 @@ type Service = {
 
 const services: Service[] = [
   {
-    id: "quiropraxia",
-    title: "Quiropraxia",
+    id: "consulta",
+    title: "Consulta",
     description:
-      "Un enfoque profesional orientado al cuidado de la columna vertebral y al funcionamiento del sistema nervioso, con una atención adaptada a cada persona.",
+      "¿Hace tiempo que convivís con dolor? Quizás comenzó con una pequeña molestia que fue empeorando. Probaste diferentes tratamientos, pero seguís sin sentirte bien. ¿Te identificás con alguna de estas situaciones?",
     image: "/images/servicios/quiropraxia.jpg",
     icon: "/images/servicios/icono-quiropraxia.png",
     benefits: [
-      "Evaluación individualizada",
-      "Atención adaptada a cada persona",
-      "Abordaje profesional de la columna vertebral",
-      "Seguimiento personalizado",
+      "Dolor de cuello, espalda o cintura.",
+      "Dolores de cabeza, mareos o zumbidos.",
+      "Bruxismo y tensión mandibular.",
+      "Dolor que se extiende hacia una pierna.",
+      "Dificultad para moverte o descansar.",
+      "Molestias que te impiden trabajar, entrenar o disfrutar de tus actividades."
     ],
   },
   {
-    id: "deportiva",
-    title: "Quiropraxia Deportiva",
+    id: "escuchamos",
+    title: "Escuchamos",
     description:
-      "Atención orientada a las necesidades de las personas que realizan actividad física, considerando sus objetivos, movimientos y exigencias deportivas.",
+      "Escuchamos tus preocupaciones y antecedentes de salud. Conocemos tu historia, tus molestias y aquello que consideres importante para comprender mejor tu situación.",
     image: "/images/servicios/deportiva.jpg",
     icon: "/images/servicios/icono-deportiva.png",
     benefits: [
-      "Evaluación de las necesidades deportivas",
-      "Atención personalizada",
-      "Acompañamiento en la actividad física",
-      "Seguimiento según cada objetivo",
+
     ],
   },
   {
-    id: "posturologia",
-    title: "Posturología",
+    id: "evaluamos",
+    title: "Evaluamos",
     description:
-      "Un abordaje orientado a evaluar la postura y comprender cómo se relaciona con los movimientos y las necesidades particulares de cada persona.",
+      "Evaluamos tu columna vertebral, movilidad y postura. Observamos cómo se mueve tu columna e identificamos posibles restricciones y desequilibrios posturales.",
     image: "/images/servicios/posturologia.jpg",
     icon: "/images/servicios/icono-posturologia.png",
     benefits: [
-      "Evaluación postural individual",
-      "Análisis de los patrones de movimiento",
-      "Atención según las necesidades personales",
-      "Seguimiento profesional",
+    ],
+  },
+  {
+    id: "revisamos",
+    title: "Revisamos ",
+    description:
+      "Revisamos tus radiografías o resonancias, si contás con ellas. Complementamos la evaluación con los estudios disponibles para conocer mejor tu condición.",
+    image: "/images/servicios/posturologia.jpg",
+    icon: "/images/servicios/icono-posturologia.png",
+    benefits: [
+    ],
+  },
+  {
+    id: "realizamos",
+    title: "Realizamos",
+    description:
+      "Realizamos los primeros ajustes quiroprácticos, cuando la evaluación lo indica. Aplicamos técnicas adaptadas a tus necesidades, priorizando tu comodidad y seguridad.",
+    image: "/images/servicios/posturologia.jpg",
+    icon: "/images/servicios/icono-posturologia.png",
+    benefits: [
+    ],
+  },
+  {
+    id: "explicamos",
+    title: "Explicamos",
+    description:
+      "Te explicamos nuestras observaciones y los pasos a seguir. Compartimos los resultados y las recomendaciones para continuar con tu atención.",
+    image: "/images/servicios/posturologia.jpg",
+    icon: "/images/servicios/icono-posturologia.png",
+    benefits: [
     ],
   },
 ];

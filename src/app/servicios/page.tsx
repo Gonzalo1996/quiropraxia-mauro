@@ -7,9 +7,9 @@ export default function Servicios() {
        <PageHero
         image="/images/div.st-hero.png"
         imageAlt="Equipo de Quiropraxia Mauro"
-        eyebrow="SOLUCIONES PARA TU BIENESTAR"
-        title="Nuestro"
-        titleHighlight="servicios"
+        eyebrow="CADA COLUMNA ES DIFERENTE. CADA ATENCIÓN TAMBIÉN."
+        title="Nuestra"
+        titleHighlight="atención"
         description="Ofrecemos una atención personalizada, adaptada a tus necesidades y objetivos. Cada tratamiento se ajusta a tu condición y a tu estilo de vida, para que recuperes el movimiento y te sientas mejor."
       />        
       <ServicesSection whatsappNumber="549XXXXXXXXXX" />
