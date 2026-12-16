@@ -1435,7 +1435,7 @@ body {
   display: flex;
   box-shadow: 0 4px 16px #0000000d;
   width: 426px;
-  height: 296px;
+  height: 370px;
 }
 
 .testimonial-avatar {
@@ -1458,7 +1458,7 @@ body {
 
 .testimonial-card h3 {
   margin: 0 0 14px;
-  color: var(--color_secondary);
+  color: var(--color-secondary);
   font-size: 17px;
   font-weight: 700;
   line-height: 1.4;
@@ -1469,7 +1469,7 @@ body {
 .testimonial-card p {
   width: 100%;
   margin: 0;
-  color: var(--color_tertiary);
+  color: var(--color-p);
   font-size: 14px;
   line-height: 1.8;
   overflow-wrap: anywhere;

@@ -5,21 +5,33 @@ import { useEffect, useRef } from "react";
 
 const testimonials = [
   {
-    name: "Nombre del paciente",
+    name: "Gimena Fernanda Ortiz",
     comment:
-      "La atención fue muy buena. Me sentí escuchado desde la primera consulta y recibí una explicación clara sobre el tratamiento.",
+      "Excelente atención! Fui por dolor lumbar y cervical constante y, después de un par de sesiones y siguiendo las recomendaciones de Mauro, disminuyó casi por completo el dolor e incluso mejoró muchísimo la calidad del sueño.",
     image: "/images/testimonio-1.jpg",
   },
   {
-    name: "Nombre del paciente",
+    name: "Jara Elías Cozzani",
     comment:
-      "Una experiencia muy positiva. Destaco la dedicación, la atención personalizada y la claridad con la que me explicaron cada paso.",
+      "Increíble terapia. Llegué a las manos de Mauro, literal, con un dolor lumbar que no me permitía ni siquiera estar parado. Hoy estoy haciendo actividad física y vida normal.",
     image: "/images/testimonio-2.jpg",
   },
   {
-    name: "Nombre del paciente",
+    name: "Marisa Mendez",
     comment:
-      "Excelente atención y profesionalismo. Me sentí acompañado durante todo el proceso y pude resolver muchas de mis dudas.",
+      "Resolví un dolor en mi hombro de varios meses y distintas prácticas. Profesionalismo y pasión por lo que hace con consejos para la vida cotidiana favoreciendo varios aspectos de nuestra salud con hábitos súper saludables.",
+    image: "/images/testimonio-3.jpg",
+  },
+  {
+    name: "Pela Troncoso",
+    comment:
+      "Agradezco haber llegado dónde Mauro, con trabajo y paciencia me pudo erradicar una contractura de años. Recomiendo su atención a todos los que veo o escucho que están con problemas!!! De 1 a 10, le doy 1000!!!",
+    image: "/images/testimonio-3.jpg",
+  },
+  {
+    name: "Mercedes Raguileo",
+    comment:
+      "Mauro es muy profesional, me ayudo con los dolores de espalda, sobre todo zona cervical y lumbar que me provocaba dolor en las piernas. Mi espalda se liberó. Lo recomiendo!!",
     image: "/images/testimonio-3.jpg",
   },
 ];
