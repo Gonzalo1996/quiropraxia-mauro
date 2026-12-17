@@ -4,9 +4,9 @@ import Link from "next/link";
 
 const articles = [
   {
-    title: "¿Qué es la quiropraxia?",
+    title: "¿Qué relación tiene tu nacimiento con tu salud actual?",
     description:
-      "Conocé los fundamentos de la quiropraxia y qué podés esperar de una consulta.",
+      "Descubrí por qué los antecedentes de tu nacimiento e infancia pueden ser importantes para comprender tu historia física.",
     image: "/images/blog-quiropraxia.jpg",
   },
   {

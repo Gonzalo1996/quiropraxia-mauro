@@ -1122,7 +1122,7 @@ body {
     overflow: hidden;
     box-shadow: 0 4px 16px #0000000d;
     width: 320px;
-    height: 473px;
+    height: 530px;
 }
 
 .blog-preview-card:hover {
@@ -1160,7 +1160,7 @@ body {
 
 .blog-preview-card-content h3 {
   color: var(--color-title);
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 700;
   line-height: 1.35;
   text-align: center;
@@ -1174,7 +1174,7 @@ body {
 .blog-preview-card-content p {
   width: 100%;
   margin: 5px 0 16px;
-  padding: 0 15px;
+  padding: 0 17px;
   color: var(--color-p);
   font-size: 14px;
   line-height: 1.5;

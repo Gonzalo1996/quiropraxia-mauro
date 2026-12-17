@@ -32,13 +32,13 @@ export default function PhilosophyAndHours() {
           </p>
         </div>
 
-        {/* Columna derecha: Horarios existentes */}
+        {/* Columna derecha: Horarios existentes 
         <div className="flex w-full justify-center">
           <div className="w-full max-w-[480px]">
             <BusinessHours phone="(+01) - 234 567 890"/>
           </div>
         </div>
-
+        */}
       </div>
     </section>
   );

@@ -33,7 +33,7 @@ export default function AboutDoctor() {
           </span>
 
           <h2 className="mt-4 text-[32px] font-bold leading-tight text-[#1A3A5B] md:text-[44px]">
-            Quiropráctico y Lic. Mauro Cantero
+            Quiropráctico y Lic. en Kinesiología y Fisiatría Mauro Cantero
           </h2>
 
           <p className="mt-3 text-[14px] font-medium text-[#5A5A5A] md:text-base">

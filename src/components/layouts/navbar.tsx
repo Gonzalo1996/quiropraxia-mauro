@@ -9,7 +9,7 @@ export default function Navbar() {
   const [showNavbar, setShowNavbar] = useState(true);
   const navItems = [
     ["Inicio", "/"],
-    ["Quiénes Somos", "/quienes-somos"],
+    ["Sobre Mi", "/sobre-mi"],
     ["¿Qué es la Quiropraxia?", "/quiropraxia"],
     ["Servicios", "/servicios"],
     ["Blog", "/blog"],

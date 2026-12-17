@@ -1,6 +1,8 @@
 
 import Image from "next/image";
 import ContactForm from "@/components/ui/contact-form";
+import BusinessHours from "@/components/ui/business-hours";
+
 
 type ContactSectionProps = {
   logo: string;
@@ -126,7 +128,8 @@ export default function ContactSection({
 
         {/* Derecha: formulario reutilizable */}
         <div className="w-full min-w-0 rounded-xl p-5  sm:p-8">
-            <ContactForm />
+           {/* <ContactForm />*/}
+            <BusinessHours phone="(+01) - 234 567 890" />
         </div>
           
       </div>

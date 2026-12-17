@@ -15,7 +15,7 @@ export default function Home() {
       <ServicesAndSchedule />
       <Services />
       <BlogPreview />
-      <ContactSection/>
+     {/* <ContactSection/>*/}
       <Testimonials />
     </main>
   );

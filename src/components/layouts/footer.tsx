@@ -4,11 +4,8 @@ import Link from "next/link";
 
 const navegacion = [
   { nombre: "Inicio", href: "/#inicio" },
-  { nombre: "Quiénes Somos", href: "/quienes-somos" },
-  {
-    nombre: "¿Qué es la quiropraxia?",
-    href: "/que-es-la-quiropraxia",
-  },
+  { nombre: "Sobre Mi", href: "/sobre-mi" },
+  { nombre: "¿Qué es la quiropraxia?", href: "/quiropraxia",},
   { nombre: "Servicios", href: "/servicios" },
 ];
 

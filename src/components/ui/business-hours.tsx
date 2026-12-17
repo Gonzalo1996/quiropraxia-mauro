@@ -12,9 +12,9 @@ interface BusinessHoursProps {
 
 const defaultSchedule: ScheduleItem[] = [
   { day: "Lunes", hours: "14:00 a 20:00" },
-  { day: "Martes", hours: "9:00 a 14:30" },
+  { day: "Martes", hours: "9:00 a 15:00" },
   { day: "Miércoles", hours: "14:00 a 20:00" },
-  { day: "Jueves", hours: "9:00 a 14:30" },
+  { day: "Jueves", hours: "9:00 a 15:00" },
   { day: "Viernes", hours: "14:00 a 20:00" },
 ];
 
